@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-20T19:53",
+ "updated": "2026-12-01T17:59",
  "source": "공연예술통합전산망(KOPIS)",
  "shows": [
   {
@@ -4665,9 +4665,9 @@
    "artist": "KEYVITUP",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf303911",
@@ -4737,9 +4737,9 @@
    "artist": "정수민",
    "subtitle": "쇼케이스",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf304855",
@@ -4773,9 +4773,9 @@
    "artist": "스티",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf305217",
@@ -4807,11 +4807,11 @@
    "source": "KOPIS",
    "title": "장키키의 토마토숲 비밀공방",
    "artist": "장키키의 토마토숲 비밀공방",
-   "subtitle": "",
    "series": "숲세권 라이브",
+   "soldOut": false,
+   "subtitle": "",
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf305599",
@@ -4848,9 +4848,9 @@
    "artist": "가비엔제이",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf305477",
@@ -4882,9 +4882,9 @@
    "artist": "아멘",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf305580",
@@ -4922,9 +4922,9 @@
    "artist": "보이드",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf306336",
@@ -4959,9 +4959,9 @@
    "artist": "오르내림 & 률",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf306508",
@@ -4995,9 +4995,9 @@
    "artist": "예함",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf307044",
@@ -5031,9 +5031,9 @@
    "artist": "소각소각",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf307047",
@@ -5068,11 +5068,11 @@
    "source": "KOPIS",
    "title": "달 단독 공연, 깽깽이풀",
    "artist": "소년",
-   "subtitle": "",
    "series": "숲세권 라이브",
+   "soldOut": false,
+   "subtitle": "",
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf306969",
@@ -5102,11 +5102,11 @@
    "source": "KOPIS",
    "title": "Grove",
    "artist": "406호 프로젝트, 연말정산",
-   "subtitle": "",
    "series": "숲세권 라이브",
+   "soldOut": false,
+   "subtitle": "",
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf306981",
@@ -5136,6 +5136,42 @@
    "source": "KOPIS",
    "title": "세계수",
    "artist": "블낫블",
+   "subtitle": "단독 공연",
+   "series": "숲세권 라이브",
+   "soldOut": false,
+   "intro": "",
+   "openAt": ""
+  },
+  {
+   "id": "pf307930",
+   "kopisId": "PF307930",
+   "date": "2026-12-19",
+   "endDate": "2026-12-19",
+   "time": "18:00",
+   "timeNote": "",
+   "times": "토요일(18:00)",
+   "venue": "mullae",
+   "venueName": "문래점",
+   "price": "전석 55,000원",
+   "runtime": "1시간 30분",
+   "age": "8세 이상",
+   "lineup": [
+    "김혜인"
+   ],
+   "poster": "assets/posters/PF307930.jpg",
+   "introImages": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307930_202612010202094790.png"
+   ],
+   "tickets": [
+    {
+     "site": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214431"
+    }
+   ],
+   "kopisUpdated": "2026-12-01 15:00:03.039801",
+   "source": "KOPIS",
+   "title": "당근밭의 파수꾼",
+   "artist": "혜이니",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
    "intro": "",
