@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:30",
+ "updated": "2026-12-03T18:07",
  "source": "공연예술통합전산망(KOPIS)",
  "shows": [
   {
@@ -5066,11 +5066,11 @@
    ],
    "kopisUpdated": "2026-11-20 15:00:03.040802",
    "source": "KOPIS",
-   "title": "달 단독 공연, 깽깽이풀",
-   "artist": "소년",
+   "title": "깽깽이풀",
+   "artist": "소년:달",
    "series": "숲세권 라이브",
    "soldOut": false,
-   "subtitle": "",
+   "subtitle": "단독 공연",
    "intro": "",
    "openAt": ""
   },
@@ -5174,9 +5174,9 @@
    "artist": "혜이니",
    "subtitle": "단독 공연",
    "series": "숲세권 라이브",
+   "soldOut": false,
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   },
   {
    "id": "pf308020",
@@ -5208,11 +5208,11 @@
    "source": "KOPIS",
    "title": "Lisianthius",
    "artist": "제아의 노래와 이야기",
-   "subtitle": "",
    "series": "숲세권 라이브",
+   "soldOut": false,
+   "subtitle": "",
    "intro": "",
-   "openAt": "",
-   "soldOut": false
+   "openAt": ""
   }
  ]
 }
